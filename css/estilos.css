@@ -1,0 +1,39 @@
+body {
+    background-image: url('../img/fondo.jpg');
+    background-size: cover;
+    font-family: "Glegoo", sans-serif;
+    color: white;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    background-color: black;
+}
+
+h2 {
+    background-color: black;
+}
+
+p {
+    background-color: rgba(0,0,0,0.6);
+    padding: 10px;
+}
+
+ul {
+    background-color: rgba(0,0,0,0.6);
+    padding: 20px;
+}
+
+header, footer {
+    background-color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+img {
+    width: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
